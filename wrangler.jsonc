@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "better-wash-solutions-3",
+  "compatibility_date": "2026-05-07",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "sb1-55num9mr copy"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
